@@ -1,0 +1,9 @@
+{
+  "name": "tendrelo-heist-entry",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node --experimental-strip-types main.ts",
+    "test:e2e": "node test/e2e.mjs"
+  }
+}
